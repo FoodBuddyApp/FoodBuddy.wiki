@@ -72,8 +72,9 @@ Response Body:
 ```
 
 ## Popular
-```
+
 Request Body
+```
 {
    maxResults: Int
 }
